@@ -1,0 +1,98 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    max-width: 80%;
+    margin: auto;
+}
+main{
+    margin: 5px;
+    gap: 10px;
+}
+header{
+    height: 150px;
+    background-color: aqua;
+    border: solid 3px darkblue;
+    text-align: center;
+    align-content: center;
+    border-radius: 15px;
+    color: white;
+    font-size: 30px;
+}
+nav{
+    height: 60px;
+    background-color: blue;
+    border-radius: 15px;
+    margin-top: 10px;
+    border: solid 3px darkblue;
+    padding: 10px;
+    align-content: center;
+    display: grid;
+    grid-template-columns: 150px 150px 150px 150px 1fr;
+    column-gap: 10px;
+}
+a{
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    font-size: 20px;
+}
+.nav1{
+    width: 150px;
+    border-radius: 10px;
+    height: 30px;
+    text-align: center;
+    align-content: center;
+}
+.nav1:hover{
+    background-color: aqua;
+}
+article{
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: 264px 1fr;
+    column-gap: 20px;
+}
+img{
+    height: 250px;
+    border-radius: 15px;
+}
+aside{
+    border: 3px solid darkblue;
+    border-radius: 15px;padding: 5px;
+    background-color: aqua;
+    text-align: center;
+    align-content: center;
+}
+section{
+    border: solid darkblue 3px;
+    border-radius: 15px;
+    align-content: center;
+    background-color: aqua;
+    font-size: 20px;
+    padding: 10px;
+}
+footer{
+    height: 100px;
+    background-color: aqua;
+    border: solid 3px darkblue;
+    text-align: center;
+    align-content: center;
+    border-radius: 15px;
+    margin-top: 10px;
+    font-size: 20px;
+}
+@media screen and (max-width:800px){
+    body{
+        max-width: 100%;
+    }
+    article{
+        grid-template-columns: 1fr;
+        row-gap: 10px;
+    }
+    nav{
+        grid-template-columns: 1fr;
+        height: 200px;
+        gap: 10px;
+    }
+}
